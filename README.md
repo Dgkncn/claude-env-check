@@ -1,5 +1,14 @@
 # Claude Env Check
 
+[![Twitter Contact](https://img.shields.io/badge/Twitter_%2F_X-@zixunclub-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/zixunclub)
+[![AI Store](https://img.shields.io/badge/AI_商店-51xueai.org-10B981?style=for-the-badge)](https://51xueai.org)
+[![Platform](https://img.shields.io/badge/Platform-Linux_%7C_macOS_%7C_Windows-0078D6?style=for-the-badge)](#)
+[![License](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](./LICENSE)
+
+> 🐦 **有任何问题联系推特：[https://x.com/zixunclub](https://x.com/zixunclub)（`@zixunclub`）**  
+> 🛒 **AI 商店：[https://51xueai.org](https://51xueai.org)**  
+> ✦ **作者 / 归属**：`nnnnbbbplus`（[@Dgkncn](https://github.com/Dgkncn)）原创开源
+
 跨平台、零额外依赖的 **Claude 登录风控环境 / 家宽 IP 纯净度 / 网卡 MAC 指纹 / CC-Desk-Tunnel 部署兼容性** 一键检测脚本。
 
 支持 **Linux**（Debian / Ubuntu / Armbian / CentOS / Alpine）、**macOS** 与 **Windows 10/11**，全程只读检测，不修改任何系统配置。
@@ -138,6 +147,24 @@ Claude Code 底层基于 Bun 构建，**不支持直接在 `HTTPS_PROXY` 中填 
 
 ---
 
+## 五、📬 联系方式与问题反馈 (Contact & Links)
+
+- 🐦 **有问题联系推特 / X**：[https://x.com/zixunclub](https://x.com/zixunclub)（`@zixunclub`）
+- 🛒 **AI 商店**：[https://51xueai.org](https://51xueai.org)
+- 🤝 **友情链接**：[LinuxDo 开源社区 (https://linux.do/)](https://linux.do/)
+- ⭐ 如果本项目对你有帮助，欢迎点个 **Star** 支持！
+
+---
+
 ## License
 
 [MIT](LICENSE)
+
+<div align="center">
+
+### 📢 **有任何问题联系推特：[https://x.com/zixunclub](https://x.com/zixunclub)**
+
+[![Twitter Follow](https://img.shields.io/badge/X%20(Twitter)-%40zixunclub-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/zixunclub)
+[![AI Store](https://img.shields.io/badge/AI%20商店-51xueai.org-10B981?style=for-the-badge)](https://51xueai.org)
+
+</div>
